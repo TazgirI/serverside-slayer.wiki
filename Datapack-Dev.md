@@ -2,4 +2,4 @@ This mod mainly relies on 1 json file located at slayerquests:slayerquests (crea
 
 That json is structured as:
 
-https://gist.github.com/TazgirI/fc153f0e8aa2087ff0d6e6d756df788e
+<script src="https://gist.github.com/TazgirI/fc153f0e8aa2087ff0d6e6d756df788e.js"></script>
