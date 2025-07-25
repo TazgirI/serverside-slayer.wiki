@@ -28,7 +28,10 @@ That json is structured as:
     // If you are using an addon that uses this mod as a library, check how many tiers that can use as they may have a limit
     "Any other tier name here":
     {
-    
+      "quest so that colon isn't red":
+      {
+        
+      }
     }
   }
 }
