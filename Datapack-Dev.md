@@ -33,7 +33,7 @@ That json is structured as:
 ```
 
 
-Additional data driven development that I'm going to implement are:
+## Additional work in progress data implementation
 
 ```
 - Quests that are automatically disabled/enabled based on game stages or other triggers
