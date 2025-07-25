@@ -2,7 +2,7 @@ This mod mainly relies on 1 json file located at slayerquests:slayerquests (crea
 
 That json is structured as:
 
-```jsonc 
+```jsonc
 {
   // You cannot change the name of this object
   "tiers":
@@ -23,12 +23,10 @@ That json is structured as:
         "lootRolls": 1, // How many times the reqard loot table is rolled, the built in loot tables have mulltiple rolls already
         "lootOverrideDirectory" : "" // Allows you to change which loot table the player is rewarded from, if left as "" the default tier loot table will be applied
       }
-    }
+    },
     // The built in Nitwit quest giving can handle an infinite number of tiers as long as you configure the right amount of tier level bounds in the config
     // If you are using an addon that uses this mod as a library, check how many tiers that can use as they may have a limit
-    "Any other tier name here":
-    {
-    }
+    "Any other tier name here": {} 
   }
 }
 ```
