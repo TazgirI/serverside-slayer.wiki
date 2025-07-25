@@ -30,10 +30,3 @@ That json is structured as:
   }
 }
 ```
-
-
-
-
-
-
-
