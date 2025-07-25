@@ -13,6 +13,8 @@ Or in more standard notation:
 
 Where y = level and x = exp
 
+Trying to invert the equation proved really hard so the function to turn exp into a level simply checks for gaps in the Exp Totals below
+
 ## Exp totals
 
 On server start, it caches a list of level boundaries by cumulatively adding the list so that
