@@ -24,7 +24,7 @@ levelBoundries(n) = equation(1) + equation(2) ...+ equation(n)
 By default, that list ends up looking like this, the numbers in the brackets are to show the amount of exp between levels
 
 <details>
-<summary> Exp Totals List <summary>
+<summary> Exp Totals List </summary>
 <per>
 
 ```
@@ -129,3 +129,5 @@ By default, that list ends up looking like this, the numbers in the brackets are
 81590  (2622)
 84274  (2684)
 ```
+</per>
+</details>
