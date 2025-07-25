@@ -15,6 +15,17 @@ Where y = level and x = exp
 
 Trying to invert the equation proved really hard so the function to turn exp into a level simply checks for gaps in the Exp Totals below
 
+```java
+for(i < 100)
+{
+    if(exp < ExpTotalList(i))
+    {
+        return i + 1;
+    }
+}
+return 100;
+```
+
 ## Exp totals
 
 On server start, it caches a list of level boundaries by cumulatively adding the list so that
