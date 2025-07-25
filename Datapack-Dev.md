@@ -1,3 +1,4 @@
+## Quests
 This mod mainly relies on 1 json file located at slayerquests:slayerquests (creatively named, I know).
 
 That json is structured as:
