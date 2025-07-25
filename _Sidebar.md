@@ -1,5 +1,5 @@
 # [Customisation](https://github.com/TazgirI/serverside-slayer/wiki/Customisation)
-***
+
 ## [Datapack Development](https://github.com/TazgirI/serverside-slayer/wiki/Datapack-Dev)
 [Quests](https://github.com/TazgirI/serverside-slayer/wiki/Datapack-Dev#quests)
 
@@ -14,4 +14,5 @@
 
 [Balancing](https://github.com/TazgirI/serverside-slayer/wiki/Slayer-EXP-and-Levels#balancing)
 
+***
 # Library Usage
