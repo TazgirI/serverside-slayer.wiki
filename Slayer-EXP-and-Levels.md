@@ -13,7 +13,7 @@ Or in more standard notation:
 
 Where y = level and x = exp
 
-Trying to invert the equation proved really hard so the function to turn exp into a level simply checks for gaps in the Exp Totals below
+Trying to invert the equation proved really hard so the function to turn exp into a level simply checks for gaps in the [Exp Totals](https://github.com/TazgirI/serverside-slayer/wiki/Slayer-EXP-and-Levels#exp-totals) 
 
 ```java
 for(i < 100)
