@@ -32,9 +32,11 @@ That json is structured as:
 ```
 
 
-Additional data driven changes I'm going to implement are:
+Additional data driven development that I'm going to implement are:
 
+```
 - Quests that are automatically disabled/enabled based on game stages or other triggers
 - Mobs that can only be attacked when you have a quest
 - Loot table functions that allow you to fetch the players slayer level 
 - // TODO: Change the context in the default loot method so it provides the player being rewarded
+```
