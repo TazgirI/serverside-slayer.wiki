@@ -1,4 +1,4 @@
-## Equation
+## Equations
 
 Converting a level to it's exp is done through the following equation:
 
