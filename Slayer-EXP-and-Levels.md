@@ -11,7 +11,7 @@ Or in more standard notation:
 
 <img width="537" height="125" alt="image" src="https://github.com/user-attachments/assets/dea4b264-e934-42be-8903-bd21e6ab1295" />
 
-Where y = level and x = exp
+(where y = level and x = exp)
 
 Trying to invert the equation proved really hard so the function to turn exp into a level simply checks for gaps in the [Exp Totals](https://github.com/TazgirI/serverside-slayer/wiki/Slayer-EXP-and-Levels#exp-totals) 
 
