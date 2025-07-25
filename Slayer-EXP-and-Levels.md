@@ -144,3 +144,15 @@ By default, that list ends up looking like this, the numbers in the brackets are
 ```
 </per>
 </details>
+
+
+## Balancing
+
+The default quests balance their exp amounts based on the average amount of quests it will take to reach the next tier
+
+* Tier 1: 13 exp average, 5 quests
+* Tier 2: 22 exp average, 9 quests
+* Tier 3: 64 exp average, 20 quests
+* Tier 4: 250 exp average, 33 quests
+* Tier 5: 597 exp average, 40 quests
+* Tier 6: 1000 exp average, 50 quests to reach max level
