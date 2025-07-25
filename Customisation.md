@@ -1,0 +1,1 @@
+[https://github.com/TazgirI/serverside-slayer/wiki/Datapack-Dev](Datapack Development)
