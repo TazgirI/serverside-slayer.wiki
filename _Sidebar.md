@@ -1,18 +1,42 @@
+# CUSTOMISATION 
 <details>
-<summary> CUSTOMISATION </summary>
-<per>
+<summary> Datapack Development </summary>
 
 ### [Datapack Development](https://github.com/TazgirI/serverside-slayer/wiki/Datapack-Dev)
 
 [Quests](https://github.com/TazgirI/serverside-slayer/wiki/Datapack-Dev#quests)
 
 [WIP data implementation](https://github.com/TazgirI/serverside-slayer/wiki/Datapack-Dev#additional-work-in-progress-data-implementation)
-
-### [Config](https://github.com/TazgirI/serverside-slayer/wiki/Config)
-
-<per>
 </details>
 
+<details>
+<summary> Config </summary>
+
+# [Config](https://github.com/TazgirI/serverside-slayer/wiki/Config)
+
+## [General](https://github.com/TazgirI/serverside-slayer/wiki/Config#general)
+
+[Bell Curve Max Passes](https://github.com/TazgirI/serverside-slayer/wiki/Config#bellcurvemaxpasses---int)
+
+[Validate Loot Tables](https://github.com/TazgirI/serverside-slayer/wiki/Config#validateloottables---boolean)
+
+[Send Quest Reminder](https://github.com/TazgirI/serverside-slayer/wiki/Config#sendquestreminder---boolean)
+
+## [Nitwit Quest Giver](https://github.com/TazgirI/serverside-slayer/wiki/Config#general)
+
+[Enable Nitwit Quests](https://github.com/TazgirI/serverside-slayer/wiki/Config#enablenitwitquests---boolean)
+
+[Enable Nitwit Behaviour Extension](https://github.com/TazgirI/serverside-slayer/wiki/Config#enablenitwitquestsextension---boolean)
+
+[Tier Level Thresholds](https://github.com/TazgirI/serverside-slayer/wiki/Config#tierlevelthresholds---listinteger)
+
+[Quest Timeout Ticks](https://github.com/TazgirI/serverside-slayer/wiki/Config#tierlevelthresholds---listinteger)
+
+### 
+
+</details>
+
+<details>
 ### [Slayer EXP and Levels](https://github.com/TazgirI/serverside-slayer/wiki/Slayer-EXP-and-Levels)
 
 [Equations](https://github.com/TazgirI/serverside-slayer/wiki/Slayer-EXP-and-Levels#equations)
