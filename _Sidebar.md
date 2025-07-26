@@ -1,5 +1,5 @@
 - [General](./Config#general)
-  * [bellCurveMaxPasses - int](#bellcurvemaxpasses---int)
+  * [bellCurveMaxPasses - int](./Config#bellcurvemaxpasses---int)
   * [validateLootTables - boolean](#validateloottables---boolean)
   * [sendQuestReminder - boolean](#sendquestreminder---boolean)
 - [Nitwit quest giver](#nitwit-quest-giver)
