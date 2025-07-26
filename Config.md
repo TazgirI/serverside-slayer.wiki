@@ -37,6 +37,9 @@ Enables the built in quest giving interaction when right clicking Nitwits, shoul
 
 See NitwitBehaviour to understand the built in system
 
+**// TODO: Link to that page once it exists**
+
+
 ## enableNitwitBehaviourExtension - boolean
 
 Allows LivingEntitys with the EXTENDS_NITWIT_BEHAVIOUR attachment to use the built in Nitwit quest giving behaviour.
@@ -46,6 +49,9 @@ This is intended as the easiest way for someone with no code knowledge to add th
 See NitwitBehaviour to understand the built in system
 
 See LibraryUsage/SuperEasy/ExtendNitwitBehaviour to make your own mob extend the nitwit behaviour
+
+**// TODO: Link to that page once it exists**
+
 
 ## tierLevelThresholds - List\<Integer\>
 **// This is likely to be moved to general and have functions added to the library in future versions**
