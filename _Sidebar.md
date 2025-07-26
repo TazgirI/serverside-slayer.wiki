@@ -1,22 +1,26 @@
-- [Config](Config)
-  - [bellCurveMaxPasses - int](Config#bellcurvemaxpasses--int)
-  - [validateLootTables - boolean](Config#validateloottables--boolean)
-  - [sendQuestReminder - boolean](Config#sendquestreminder--boolean)
-  - [enableNitwitQuests - boolean](Config#enablenitwitquests--boolean)
-  - [enableNitwitBehaviourExtension - boolean](Config#enablenitwitbehaviourextension--boolean)
-  - [tierLevelThresholds - List<Integer>](Config#tierlevelthresholds--listinteger)
-  - [questTimoutTicks - int](Config#questtimoutticks--int)
+- [Home](0-Home)
 
-- [Datapack-Dev](Datapack-Dev)
-  - [Quests](Datapack-Dev#quests)
-  - [Additional work in progress data implementation](Datapack-Dev#additional-work-in-progress-data-implementation)
+## Customisation
 
-- [Home](Home)
+- [Config](2-Config)
+  - [bellCurveMaxPasses](2-Config#bellcurvemaxpasses--int)
+  - [validateLootTables](2-Config#validateloottables--boolean)
+  - [sendQuestReminder](2-Config#sendquestreminder--boolean)
+  - [enableNitwitQuests](2-Config#enablenitwitquests--boolean)
+  - [enableNitwitBehaviourExtension](2-Config#enablenitwitbehaviourextension--boolean)
+  - [tierLevelThresholds](2-Config#tierlevelthresholds--listinteger)
+  - [questTimoutTicks](2-Config#questtimoutticks--int)
 
-- [Nitwit-Behaviour](Nitwit-Behaviour)
+- [Datapack-Dev](3-Datapack-Dev)
+  - [Quests](3-Datapack-Dev#quests)
+  - [Additional work in progress data implementation](3-Datapack-Dev#additional-work-in-progress-data-implementation)
 
-- [Slayer-EXP-and-Levels](Slayer-EXP-and-Levels)
-  - [Equations](Slayer-EXP-and-Levels#equations)
-  - [Exp totals](Slayer-EXP-and-Levels#exp-totals)
-  - [Balancing](Slayer-EXP-and-Levels#balancing)
+## Basics
+
+- [Nitwit-Behaviour](101-Nitwit-Behaviour)
+
+- [Slayer-EXP-and-Levels](102-Slayer-EXP-and-Levels)
+  - [Equations](102-Slayer-EXP-and-Levels#equations)
+  - [Exp totals](102-Slayer-EXP-and-Levels#exp-totals)
+  - [Balancing](102-Slayer-EXP-and-Levels#balancing)
 
