@@ -1,6 +1,6 @@
 ## General
 
-# bellCurveMaxPasses - int
+### bellCurveMaxPasses - int
 
 Controls the maximum amount of attempts for quests to land between their minimum and maximum value, if it reaches this amount of attempts it will just assign the quest average.
 
@@ -10,7 +10,7 @@ Check DataTypes/Quests/CalcQuestCap to see it's usage
 
 // TODO: Link to that page once it exists
 
-# validateLootTables - boolean
+### validateLootTables - boolean
 
 If this is true, the server will verify that "slayerquests:tier_loot/tiername" exists for every registered tier name.
 
@@ -23,12 +23,12 @@ Check JsonProcessing/ValidateTierLoot to see what is run when this is true.
 
 ## Nitwit quest giver
 
-# enableNitwitQuests - boolean
+### enableNitwitQuests - boolean
 
 Enables the quest giving interaction when right clicking Nitwits 
 
-# tierLevelThresholds - List<Integer>
+### tierLevelThresholds - List<Integer>
 
-# questTimoutTicks - int
+### questTimoutTicks - int
 
-# sendQuestReminder - boolean
+### sendQuestReminder - boolean
