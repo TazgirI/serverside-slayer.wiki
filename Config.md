@@ -37,7 +37,7 @@ Enables the built in quest giving interaction when right clicking Nitwits, shoul
 
 See NitwitBehaviour to understand the built in system
 
-## enableNitwitQuestsExtension - boolean
+## enableNitwitBehaviourExtension - boolean
 
 Allows LivingEntitys with the EXTENDS_NITWIT_BEHAVIOUR attachment to use the built in Nitwit quest giving behaviour.
 
