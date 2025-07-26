@@ -39,7 +39,7 @@ See NitwitBehaviour to understand the built in system
 
 See LibraryUsage/SuperEasy/ExtendNitwitBehaviour to make your own mob extend the nitwit behaviour
 
-## tierLevelThresholds - List<Integer>
+## tierLevelThresholds - List\<Integer\>
 // This is likely to be moved to general ands have functions added to the library in future versions
 
 A list used to map each tier to a Slayer Level where it is unlocked, if there are less thresholds than tiers then all remaining tiers are assigned to the rightmost threshold.
