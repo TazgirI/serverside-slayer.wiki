@@ -11,3 +11,5 @@ When right clicked, Nitwits will:
 - If the player presses ```[accept]``` they are assigned that quest, the Nitwit clears it's quest and a small message is sent to the player
 
 - If the player presses ```[give me harder quests]``` they are sent a message explaining the level system with ```[accept quest anyway]``` at the bottom
+
+<img width="447" height="64" alt="image" src="https://github.com/user-attachments/assets/1a0d077d-0cdf-4a2a-ae06-15cc9d408705" />
