@@ -25,6 +25,10 @@ Check JsonProcessing/ValidateTierLoot to see what is run when this is true.
 
 If true, players will be sent a reminder about their current quest when they connect to the server.
 
+If the player has a quest but it is incomplete, they will receive the message "Reminder, you still need to kill {questCap - questCurrent} {questMob}s"
+
+If the player has a quest which is completed, they will receive "You have a completed quest to hand in"
+
 # Nitwit quest giver
 
 ## enableNitwitQuests - boolean
