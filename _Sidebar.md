@@ -54,7 +54,7 @@
 <details>
 <summary> &nbsp;&nbsp; Nitwit Behaviour </summary>
 
-[TLDR](<img width="447" height="64" alt="image" src="https://github.com/user-attachments/assets/1a0d077d-0cdf-4a2a-ae06-15cc9d408705" />)
+[TLDR](https://github.com/TazgirI/serverside-slayer/wiki/Nitwit-Behaviour#tldr/>)
 
 </details>
 
