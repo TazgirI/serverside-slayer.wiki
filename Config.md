@@ -25,9 +25,31 @@ Check JsonProcessing/ValidateTierLoot to see what is run when this is true.
 
 ## enableNitwitQuests - boolean
 
-Enables the quest giving interaction when right clicking Nitwits 
+Enables the built in quest giving interaction when right clicking Nitwits, should be false if this mod is present for library purposes.
+
+See NitwitBehaviour to understand the built in system
+
+## enableNitwitQuestsExtension - boolean
+
+Allows LivingEntitys with the EXTENDS_NITWIT_BEHAVIOUR attachment to use the built in Nitwit quest giving behaviour.
+
+This is intended as the easiest way for someone with no code knowledge to add their own quest giver.
+
+See NitwitBehaviour to understand the built in system
+
+See LibraryUsage/SuperEasy/ExtendNitwitBehaviour to make your own mob extend the nitwit behaviour
 
 ## tierLevelThresholds - List<Integer>
+// This is likely to be moved to general ands have functions added to the library in future versions
+
+A list used to map each tier to a Slayer Level where it is unlocked, if there are less thresholds than tiers then all remaining tiers are assigned to the rightmost threshold.
+
+The list is processed by getting the top most tier in slayerquests.json and assigning it to the first Integer in this list then continuing along both lists.
+
+See NitwitBehaviour/CalculatePossibleTiers to see where this is used
+
+See JsonProcessing/MainProcessing to see where this is allocated to each tier
+
 
 ## questTimoutTicks - int
 
