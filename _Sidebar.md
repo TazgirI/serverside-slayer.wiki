@@ -1,5 +1,5 @@
 <details>
-<summary> ► CUSTOMISATION</summary>
+<summary> CUSTOMISATION </summary>
 <per>
 
 ### [Datapack Development](https://github.com/TazgirI/serverside-slayer/wiki/Datapack-Dev)
