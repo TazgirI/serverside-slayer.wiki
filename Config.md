@@ -21,6 +21,10 @@ Check JsonProcessing/ValidateTierLoot to see what is run when this is true.
 
 // TODO: Link to that page once it exists
 
+## sendQuestReminder - boolean
+
+If true, players will be sent a reminder about their current quest when they connect to the server.
+
 # Nitwit quest giver
 
 ## enableNitwitQuests - boolean
@@ -50,7 +54,16 @@ See NitwitBehaviour/CalculatePossibleTiers to see where this is used
 
 See JsonProcessing/MainProcessing to see where this is allocated to each tier
 
+// TODO: Link to that page once it exists
 
 ## questTimoutTicks - int
 
-## sendQuestReminder - boolean
+Determines how long a quest offer is valid for.
+If someone attempts to accept a quest when more ticks than the set amount have passed, it will instead return an error message that the offer expired.
+
+See NitwitBehaviour/AcceptingQuest to see where this is used
+
+// TODO: Link to that page once it exists
+
+
+
