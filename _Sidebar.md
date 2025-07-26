@@ -1,7 +1,9 @@
-# [Customisation](https://github.com/TazgirI/serverside-slayer/wiki/Customisation)
 <details>
+<summary> ► CUSTOMISATION</summary>
 <per>
+
 ### [Datapack Development](https://github.com/TazgirI/serverside-slayer/wiki/Datapack-Dev)
+
 [Quests](https://github.com/TazgirI/serverside-slayer/wiki/Datapack-Dev#quests)
 
 [WIP data implementation](https://github.com/TazgirI/serverside-slayer/wiki/Datapack-Dev#additional-work-in-progress-data-implementation)
