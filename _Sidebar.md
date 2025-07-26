@@ -5,12 +5,12 @@
 
 - [Config](Config)
   - [bellCurveMaxPasses - int](Config#bellcurvemaxpasses-\--int)
-  - [validateLootTables - boolean](Config#validateloottables--boolean)
-  - [sendQuestReminder - boolean](Config#sendquestreminder--boolean)
-  - [enableNitwitQuests - boolean](Config#enablenitwitquests--boolean)
-  - [enableNitwitBehaviourExtension - boolean](Config#enablenitwitbehaviourextension--boolean)
-  - [tierLevelThresholds - List\<Integer\>](Config#tierlevelthresholds--listinteger)
-  - [questTimoutTicks - int](Config#questtimoutticks--int)
+  - [validateLootTables - boolean](Config#validateloottables-\--boolean)
+  - [sendQuestReminder - boolean](Config#sendquestreminder-\--boolean)
+  - [enableNitwitQuests - boolean](Config#enablenitwitquests-\--boolean)
+  - [enableNitwitBehaviourExtension - boolean](Config#enablenitwitbehaviourextension-\--boolean)
+  - [tierLevelThresholds - List\<Integer\>](Config#tierlevelthresholds-\--listinteger)
+  - [questTimoutTicks - int](Config#questtimoutticks-\--int)
 
 - [Datapack-Dev](Datapack-Dev)
   - [Quests](Datapack-Dev#quests)
