@@ -1,4 +1,4 @@
-# This is a hurried chat GPT generation, I don't know bash but needed a custom Sidebbar generation
+# This is a hurried chat GPT generation, I don't know bash but needed a custom sidebar generation
 #!/bin/bash
 
 # Files to ignore
@@ -36,15 +36,10 @@ for f in "${files[@]}"; do
     grep '^##' "$f" | sed -E 's/^(#{2,}) (.*)/\1|\2/' | while IFS='|' read hashes header; do
       indent=$(( ${#hashes} - 1 ))
 
-      # Trim display text at " - ", but keep full header for anchor
-      display_text="${header%% - *}"
-      [[ -z "$display_text" ]] && display_text="$header"
+      # Display full header text (no trimming)
+      display_text="$header"
 
       # Build anchor from full header
       anchor=$(echo "$header" | tr '[:upper:]' '[:lower:]' | sed -E 's/[^a-z0-9 ]//g' | tr ' ' '-')
 
-      printf "%*s- [%s](%s#%s)\n" $((indent * 2)) '' "$display_text" "$name" "$anchor" >> _Sidebar.md
-    done
-    echo "" >> _Sidebar.md
-  fi
-done
+      printf "%*s- [%s](%s#%s)\n"*
