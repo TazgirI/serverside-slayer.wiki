@@ -1,6 +1,6 @@
 # CUSTOMISATION 
 <details>
-<summary> Datapack Development </summary>
+<summary> &nbsp;&nbsp; Datapack Development </summary>
 
 ### [Datapack Development](https://github.com/TazgirI/serverside-slayer/wiki/Datapack-Dev)
 
@@ -10,7 +10,7 @@
 </details>
 
 <details>
-<summary> Config </summary>
+<summary> &nbsp;&nbsp; Config </summary>
 
 ## [Config](https://github.com/TazgirI/serverside-slayer/wiki/Config)
 
@@ -39,7 +39,7 @@
 # Mechanics
 
 <details>
-<summary> Slayer Exp and Levels </summary>
+<summary> &nbsp;&nbsp; Slayer Exp and Levels </summary>
 
 ### [Slayer EXP and Levels](https://github.com/TazgirI/serverside-slayer/wiki/Slayer-EXP-and-Levels)
 
@@ -52,7 +52,7 @@
 </details>
 
 <details>
-<summary> Nitwit Behaviour </summary>
+<summary> &nbsp;&nbsp; Nitwit Behaviour </summary>
 
 </details>
 
