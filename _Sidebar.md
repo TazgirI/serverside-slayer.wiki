@@ -1,4 +1,4 @@
-- [General](#general)
+- [General](/Config#general)
   * [bellCurveMaxPasses - int](#bellcurvemaxpasses---int)
   * [validateLootTables - boolean](#validateloottables---boolean)
   * [sendQuestReminder - boolean](#sendquestreminder---boolean)
