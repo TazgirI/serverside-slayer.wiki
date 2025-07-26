@@ -1,7 +1,6 @@
 #!/bin/bash
 
 rm -f _Sidebar.md
-echo "# Wiki Sidebar" >> _Sidebar.md
 
 for f in *.md; do
   [[ "$f" == _* ]] && continue

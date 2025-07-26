@@ -7,10 +7,6 @@
   - [tierLevelThresholds - List<Integer>](Config#tierlevelthresholds--listinteger)
   - [questTimoutTicks - int](Config#questtimoutticks--int)
 
-- [Customisation](Customisation)
-  - [[Datapack Development](https://github.com/TazgirI/serverside-slayer/wiki/Datapack-Dev)](Customisation#datapack-developmenthttpsgithubcomtazgiriserversideslayerwikidatapackdev)
-  - [[Slayer EXP and levels](https://github.com/TazgirI/serverside-slayer/wiki/Slayer-EXP-and-Levels)](Customisation#slayer-exp-and-levelshttpsgithubcomtazgiriserversideslayerwikislayerexpandlevels)
-
 - [Datapack-Dev](Datapack-Dev)
   - [Quests](Datapack-Dev#quests)
   - [Additional work in progress data implementation](Datapack-Dev#additional-work-in-progress-data-implementation)
