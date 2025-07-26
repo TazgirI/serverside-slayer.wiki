@@ -1,4 +1,3 @@
-# Wiki Sidebar
 - [Config](Config)
   - [bellCurveMaxPasses - int](Config#bellcurvemaxpasses--int)
   - [validateLootTables - boolean](Config#validateloottables--boolean)
