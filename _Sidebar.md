@@ -4,7 +4,7 @@
 ## Customisation
 
 - [Config](Config)
-  - [bellCurveMaxPasses - int](Config#bellcurvemaxpasses--int)
+  - [bellCurveMaxPasses - int](Config#bellcurvemaxpasses---int)
   - [validateLootTables - boolean](Config#validateloottables--boolean)
   - [sendQuestReminder - boolean](Config#sendquestreminder--boolean)
   - [enableNitwitQuests - boolean](Config#enablenitwitquests--boolean)
