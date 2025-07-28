@@ -2,10 +2,9 @@
 #!/bin/bash
 
 # Files to ignore
-IGNORE_FILES=("GenerateSidebar.sh","_Sidebar.md",".gitignore")
+IGNORE_FILES=("GenerateSidebar.sh" , "_Sidebar.md" , ".gitignore")
 
 rm -f _Sidebar.md
-echo "# Wiki Sidebar" >> _Sidebar.md
 
 declare -A file_order
 
