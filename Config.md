@@ -37,9 +37,7 @@ If the player has a quest which is completed, they will receive `You have a comp
 
 Enables the built in quest giving interaction when right clicking Nitwits, should be false if this mod is present for library purposes.
 
-See NitwitBehaviour to understand the built in system
-
-**// TODO: Link to that page once it exists**
+See [Nitwit Behaviour](Nitwit-Behaviour) to understand the built in system
 
 
 ## enableNitwitBehaviourExtension - boolean
@@ -48,11 +46,9 @@ Allows LivingEntitys with the EXTENDS_NITWIT_BEHAVIOUR attachment to use the bui
 
 This is intended as the easiest way for someone with no code knowledge to add their own quest giver.
 
-See NitwitBehaviour to understand the built in system
+See [Nitwit Behaviour](Nitwit-Behaviour) to understand the built in system
 
-See LibraryUsage/SuperEasy/ExtendNitwitBehaviour to make your own mob extend the nitwit behaviour
-
-**// TODO: Link to that page once it exists**
+See [LibraryUsage/SuperSimple](Super-Simple#extending-the-nitwit-behaviour) to make your own mob extend the nitwit behaviour
 
 
 ## tierLevelThresholds - List\<Integer\>
@@ -62,7 +58,7 @@ A list used to map each tier to a Slayer Level where it is unlocked, if there ar
 
 The list is processed by getting the top most tier in slayerquests.json and assigning it to the first Integer in this list then continuing along both lists.
 
-See NitwitBehaviour/CalculatePossibleTiers to see where this is used
+See [NitwitBehaviour](Nitwit-Behaviour)/CalculatePossibleTiers to see where this is used
 
 See JsonProcessing/MainProcessing to see where this is allocated to each tier
 
@@ -73,7 +69,7 @@ See JsonProcessing/MainProcessing to see where this is allocated to each tier
 Determines how long a quest offer is valid for.
 If someone attempts to accept a quest when more ticks than the set amount have passed, it will instead return an error message that the offer expired.
 
-See NitwitBehaviour/AcceptingQuest to see where this is used
+See [Nitwit Behaviour](Nitwit-Behaviour)/AcceptingQuest to see where this is used
 
 **// TODO: Link to that page once it exists**
 
