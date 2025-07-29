@@ -24,4 +24,4 @@ public int lootRolls; // How many times the provided loot table should be rolled
 public ResourceLocation lootLocation; // The loot table that is rolled on quest completion
 ```
 
-See [bellCurveMaxPasses]([bellCurveMaxPasses](Config#bellcurvemaxpasses---int))
+See [bellCurveMaxPasses](Config#bellcurvemaxpasses--int)
