@@ -23,4 +23,5 @@ public int max; // If the skew being applied to this quests mean results above m
 public int lootRolls; // How many times the provided loot table should be rolled on quest completion
 public ResourceLocation lootLocation; // The loot table that is rolled on quest completion
 ```
-See [bellCurveMaxPasses]([bellCurveMaxPasses](https://github.com/TazgirI/serverside-slayer/wiki/Config#bellcurvemaxpasses---int))
+
+See [bellCurveMaxPasses]([bellCurveMaxPasses](Config#bellcurvemaxpasses---int))
