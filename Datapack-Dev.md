@@ -23,7 +23,7 @@ That json is structured as:
         "questMax": 0,// and is re-calculated if it isn't within the bounds of "questMax" or "questMin"
         "questMin": 0,
         "slayerExpPerMob": 0, // The player is granted this * the calculated questCap when they hand in the quest
-        "lootRolls": 1, // How many times the reqard loot table is rolled, the built in loot tables have mulltiple rolls already
+        "lootRolls": 1, // How many times the reward loot table is rolled, the built in loot tables have multiple rolls already
         "lootOverrideDirectory" : "" // Allows you to change which loot table the player is rewarded from, if left as "" the default tier loot table will be applied
       }
     },
